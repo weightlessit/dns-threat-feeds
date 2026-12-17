@@ -2,12 +2,13 @@
 # Description: SANS DShield top attacking subnets, optimized for firewall ingestion -- uses IP range format (opendbl.net)
 # Homepage: https://github.com/weightlessit/dns-threat-feeds
 # License: MIT
-# Last modified: 2026-12-17 17:58:06 UTC
+# Last modified: 2026-12-17 21:49:38 UTC
 # Total entrys: 20
 #
 # Auto-generated -- do not edit manually.
 # FortiGate external threat feed format (one entry per line).
 #
+109.105.210.0-109.105.210.255
 147.185.132.0-147.185.132.255
 147.185.133.0-147.185.133.255
 151.243.11.0-151.243.11.255
@@ -26,5 +27,4 @@
 66.132.195.0-66.132.195.255
 85.155.15.0-85.155.15.255
 85.217.140.0-85.217.140.255
-86.38.187.0-86.38.187.255
 91.196.152.0-91.196.152.255
