@@ -2,8 +2,8 @@
 # Description: Spamhaus Don't Route Or Peer list -- hijacked IP ranges (EDROP has been merged into this list)
 # Homepage: https://github.com/weightlessit/dns-threat-feeds
 # License: MIT
-# Last modified: 2026-12-22 13:53:38 UTC
-# Total entrys: 1768
+# Last modified: 2026-12-22 22:43:15 UTC
+# Total entrys: 1767
 #
 # Auto-generated -- do not edit manually.
 # FortiGate external threat feed format (one entry per line).
@@ -727,7 +727,6 @@
 194.60.248.0/24
 194.62.244.0/22
 194.85.250.0/24
-195.133.16.0/24
 195.162.249.0/24
 195.162.250.0/23
 195.162.252.0/24
