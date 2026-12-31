@@ -2,8 +2,8 @@
 # Description: Emerging Threats firewall block IP list -- broader than the compromised-ips feed, includes known malicious sources
 # Homepage: https://github.com/weightlessit/dns-threat-feeds
 # License: MIT
-# Last modified: 2026-12-31 13:49:43 UTC
-# Total entrys: 1788
+# Last modified: 2026-12-31 23:05:12 UTC
+# Total entrys: 1787
 #
 # Auto-generated -- do not edit manually.
 # FortiGate external threat feed format (one entry per line).
@@ -437,6 +437,7 @@
 167.31.0.0/16
 167.74.0.0/18
 167.87.0.0/16
+167.94.146.0/24
 168.0.212.0/22
 168.151.128.0/20
 168.151.145.0/24
@@ -883,7 +884,6 @@
 199.120.160.0/24
 199.120.163.0/24
 199.164.242.0/24
-199.165.159.0/24
 199.165.237.0/24
 199.165.238.0/24
 199.165.32.0/19
@@ -1586,7 +1586,6 @@
 65.166.249.0/24
 65.205.64.0/22
 65.216.208.0/21
-65.49.1.0/24
 66.132.172.0/24
 66.132.186.0/24
 66.132.195.0/24
